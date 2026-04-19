@@ -1,0 +1,21 @@
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Local data / exports
+*.csv
+*.pkl
+*.joblib
+*.zip
+*.rar
+
+# Large media kept out of git
+*.mp4
+
