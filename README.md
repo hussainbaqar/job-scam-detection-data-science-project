@@ -83,15 +83,6 @@ The notebook also contains an install cell for selected package versions.
 - **Medium article:** see [`Medium Article Link.txt`](./Medium%20Article%20Link.txt)
 - **Presentation / demo:** see [`Presentation Link.txt`](./Presentation%20Link.txt)
 
-## Resume-Friendly Summary
-
-This project demonstrates practical experience in:
-
-- machine learning for classification
-- NLP / text feature engineering
-- imbalanced-dataset handling
-- model evaluation and decision-threshold optimization
-- communicating results through notebooks, presentations, and written summaries
 
 ## Notes
 
